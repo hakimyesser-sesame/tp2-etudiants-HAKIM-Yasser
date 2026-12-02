@@ -57,24 +57,33 @@ Format d'un étudiant : `{ "id": 1, "nom": "Amine", "email": "amine@sesame.tn", 
 
 On y voit les beans `etudiantController`, `etudiantService` et `etudiantRepository` affichés par `AfficheurBeans`.
 
+![Console au démarrage](captures/console.png)
 
 ## Tests (Swagger)
 
-**Test 1 — `GET /api/etudiants` → 200 + les 3 étudiants**
+**Test 1 — `GET /api/etudiants` → 200 + les 3 étudiants**  
+![Test 1](captures/test1.png)
 
-**Test 2 — `GET /api/etudiants?filiere=Informatique` → 200 + les 2 étudiants en Informatique**
+**Test 2 — `GET /api/etudiants?filiere=Informatique` → 200 + les 2 étudiants en Informatique**  
+![Test 2](captures/test2.png)
 
-**Test 3 — `GET /api/etudiants?filiere=Droit` → 200 + liste vide**
+**Test 3 — `GET /api/etudiants?filiere=Droit` → 200 + liste vide**  
+![Test 3](captures/test3.png)
 
-**Test 4 — `GET /api/etudiants/1` → 200 + l'étudiant 1**
+**Test 4 — `GET /api/etudiants/1` → 200 + l'étudiant 1**  
+![Test 4](captures/test4.png)
 
-**Test 5 — `GET /api/etudiants/99` → 404**
+**Test 5 — `GET /api/etudiants/99` → 404**  
+![Test 5](captures/test5.png)
 
-**Test 6 — `POST /api/etudiants` `{"nom":"Salma","email":"salma@sesame.tn","filiere":"Gestion"}` → 201 + étudiant avec id = 4**
+**Test 6 — `POST /api/etudiants` `{"nom":"Salma","email":"salma@sesame.tn","filiere":"Gestion"}` → 201 + étudiant avec id = 4**  
+![Test 6](captures/test6.png)
 
-**Test 7 — `POST /api/etudiants` `{"nom":"","email":"x@sesame.tn","filiere":"Gestion"}` → 400**
+**Test 7 — `POST /api/etudiants` `{"nom":"","email":"x@sesame.tn","filiere":"Gestion"}` → 400**  
+![Test 7](captures/test7.png)
 
-**Test 8 — `DELETE /api/etudiants/4` → 204 (corps vide)**
+**Test 8 — `DELETE /api/etudiants/4` → 204 (corps vide)**  
+![Test 8](captures/test8.png)
 
 ## Pourquoi injecter les dépendances par le constructeur ?
 
